@@ -146,7 +146,7 @@ Ensure your project repository contains the root structure with the `esp/` direc
 5.  Click **Deploy Web Service**.
 
 ### 3. Update ESP32 API Endpoint
-Your live backend URL is: **`https://esp-2-om6t.onrender.com`**
+Your live backend URL is:**[https://esp-2-om6t.onrender.com](https://esp-2-om6t.onrender.com)**
 
 Ensure the endpoint is set in both files:
 *   In `fullandfinal.ino` (line 22):
