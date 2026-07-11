@@ -1,0 +1,9 @@
+node_modules/
+.vscode/
+ino_preview.html
+.DS_Store
+*.log
+.git_backup/
+.git_backup*
+**/git_backup/
+**/.git_backup/
