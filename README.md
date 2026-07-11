@@ -11,11 +11,11 @@ The dashboard frontend and local captive portal are designed to match the **Mode
 *   **Card contrast**: Soft cream (`#edf2e3`) and lime-green floating panels with a rounded design system.
 *   **Typography**: Warm editorial serifs (`Fraunces`) for metrics and display headers combined with clean geometric sans-serifs (`Inter`) for data logs and widgets.
 
-### Live Dashboard Preview
-![Dashboard Analytics](dashboard_screenshot.png)
+### Energy Monitoring Dashboard
+![Energy Monitoring Dashboard](energy_monitoring_dashboard.png)
 
-### Local Captive Portal Interface
-![Captive Portal Preview](captive_portal_screenshot.png)
+### Smart Classroom IoT Dashboard
+![Smart Classroom IoT Dashboard](Smart_Classroom_IoT_Dashboard.png)
 
 ---
 
