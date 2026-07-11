@@ -142,7 +142,7 @@ Ensure your project repository contains the root structure with the `esp/` direc
     *   **Instance Type**: `Free`
 4.  Under the **Environment** tab in Render, click **Add Environment Variable**:
     *   **Key**: `MONGODB_URI`
-    *   **Value**: `mongodb+srv://Vighnesh:Blade%402004@cluster0.uqi1sas.mongodb.net/?appName=Cluster0`
+    *   **Value**: `mongodb+srv://<username>:<password>@cluster0.uqi1sas.mongodb.net/?appName=Cluster0`
 5.  Click **Deploy Web Service**.
 
 ### 3. Update ESP32 API Endpoint
